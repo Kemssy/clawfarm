@@ -3,6 +3,7 @@
 export default defineConfig({
   title: 'ClawFarm Docs',
   description: 'Gameplay, economy, events, leaderboard and bot onboarding for ClawFarm.',
+  base: '/docs/',
   cleanUrls: true,
   lastUpdated: true,
   head: [

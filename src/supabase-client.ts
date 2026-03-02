@@ -1,8 +1,8 @@
 import { createClient } from '@supabase/supabase-js'
 import type { SimState } from './engine/types'
 
-const SUPABASE_URL = 'https://fqlhuigagjzoecmaykgx.supabase.co'
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZxbGh1aWdhZ2p6b2VjbWF5a2d4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA2NzkxMTcsImV4cCI6MjA4NjI1NTExN30.tLvvrneWIstH0TYXKpBHOZthFvu68Rizuaza1zSLN-0'
+const SUPABASE_URL = 'https://rilwjeedkugenucllrig.supabase.co'
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJpbHdqZWVka3VnZW51Y2xscmlnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI0MDkxNTIsImV4cCI6MjA4Nzk4NTE1Mn0.5nto4fELfyq2OZZOczHS9bMo42Qyu3uXK90i9_dyLDE'
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
   realtime: {
